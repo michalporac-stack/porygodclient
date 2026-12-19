@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "pory",
+  "version": "${version}",
+  "name": "Pory Client",
+  "description": "A modular, client-side HUD and Click GUI for Minecraft 1.21.11.",
+  "authors": ["Pory Client"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.pory.client.PoryClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.0"
+  }
+}
