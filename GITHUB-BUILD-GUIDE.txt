@@ -1,0 +1,15 @@
+# Pory Client — GitHub Actions build
+
+1. On GitHub, create a **new repository**. Name it `PoryClient`. Public or private is fine.
+2. On the repository page, choose **Add file → Upload files**.
+3. Extract this ZIP on your device first, then upload the *contents* of the extracted folder (including the hidden `.github` folder) to the repository's main page.
+4. Commit the upload to the `main` branch.
+5. Open the repository's **Actions** tab. Select **Build Pory Client** on the left.
+6. Choose **Run workflow → Run workflow** if it has not started automatically.
+7. Wait for the run to finish. If it succeeds, open the run and find **Artifacts** at the bottom. Download `Pory-Client-JAR`.
+8. Extract the artifact ZIP. The `.jar` inside `build/libs` is the mod file.
+
+Important:
+- This workflow uses Java 21 on GitHub's servers; you do not install Java 21 locally.
+- The source project has not yet been compiled or tested. If the build fails, share the error text or a screenshot and I can help diagnose it.
+- Do not share your GitHub password or private access tokens.
